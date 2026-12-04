@@ -1,0 +1,258 @@
+<html>
+<head>
+	<style>
+		html, body {
+			height: 100%;
+			margin: 0;
+		}
+
+		/* Main background for the whole website */
+		body {
+			background-image: url('background_2.jpg');
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+			background-attachment: fixed;
+		}
+
+		table {
+			height: 100%;
+			width: 100%;
+		}
+
+		/* Sidebar */
+		.sidebar {
+			background: linear-gradient(to bottom, #89CFF0, #4B0082);
+			padding: 40px 28px;
+			width: 240px;
+			height: 100%;
+			border-radius: 0 14px 14px 0;
+			box-sizing: border-box;
+		}
+
+		.sidebar ul {
+			list-style: none;
+			padding: 0;
+			margin: 0;
+		}
+
+		.sidebar a {
+			color: #FF69B4;
+			text-decoration: none;
+			font-weight: bold;
+			font-size: 22px;
+			display: block;
+			padding: 14px 0;
+			-webkit-text-stroke: 0.3px black;
+			text-shadow: 
+				-0.3px -0.3px 0 black,
+				 0.3px -0.3px 0 black,
+				-0.3px  0.3px 0 black,
+				 0.3px  0.3px 0 black;
+		}
+
+		.sidebar a:hover {
+			color: #ff85c1;
+		}
+
+		/* ===== ABOUT ME PAGE BACKGROUND ===== */
+		#about-me {
+			background-image: url('Aboutme_background.jpg');
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+			min-height: 100vh;
+			padding: 40px;
+			box-sizing: border-box;
+		}
+
+		/* About Me text - white */
+		#about-me h1,
+		#about-me p {
+			color: white;
+			font-weight: bold;
+			-webkit-text-stroke: 0;
+			text-shadow: none;
+		}
+	</style>
+
+	<script>
+		function showPage(pageId) {
+			var sections = document.getElementsByClassName("page");
+			for (var i = 0; i < sections.length; i++) {
+				sections[i].style.display = "none";
+			}
+			document.getElementById(pageId).style.display = "block";
+		}
+		window.onload = function() {
+			showPage("home");
+		}
+	</script>
+</head>
+<body>
+	<table>
+		<tr>
+			<td width="280" valign="top" style="height: 100%;">
+				<div class="sidebar">
+					<ul>
+						<li><a href="#" onclick="showPage('home'); return false;">home</a></li>
+						<li><a href="#" onclick="showPage('craft-kit'); return false;">craft kit</a></li>
+						<li><a href="#" onclick="showPage('costumes'); return false;">costumes</a></li>
+						<li><a href="#" onclick="showPage('concept-art'); return false;">concept art</a></li>
+						<li><a href="#" onclick="showPage('illustrations'); return false;">illustrations</a></li>
+						<li><a href="#" onclick="showPage('oil-paintings'); return false;">oil paintings</a></li>
+						<li><a href="#" onclick="showPage('about-me'); return false;">about me</a></li>
+					</ul>
+				</div>
+			</td>
+			<td valign="top">
+
+				<!-- HOME PAGE -->
+				<div id="home" class="page">
+					
+				</div>
+
+				<!-- CRAFT KIT PAGE -->
+				<div id="craft-kit" class="page" style="display:none;">
+					<h1>craft kit</h1>
+					<img src="image1.jpg" alt="image 1">
+					<img src="image2.jpg" alt="image 2">
+					<img src="image3.jpg" alt="image 3">
+					<ul><li>list content 1</li></ul>
+					<ul><li>list content 2</li></ul>
+					<ul><li>list content 3</li></ul>
+					<ul><li>list content 4</li></ul>
+					<ul><li>list content 5</li></ul>
+					<ul><li>list content 6</li></ul>
+					<ul><li>list content 7</li></ul>
+					<ul><li>list content 8</li></ul>
+					<ul><li>list content 9</li></ul>
+					<ul><li>list content 10</li></ul>
+				</div>
+
+				<!-- COSTUMES PAGE -->
+				<div id="costumes" class="page" style="display:none;">
+					<h1>costumes</h1>
+					<img src="image1.jpg" alt="image 1">
+					<img src="image2.jpg" alt="image 2">
+					<img src="image3.jpg" alt="image 3">
+					<ul><li>list content 1</li></ul>
+					<ul><li>list content 2</li></ul>
+					<ul><li>list content 3</li></ul>
+					<ul><li>list content 4</li></ul>
+					<ul><li>list content 5</li></ul>
+					<ul><li>list content 6</li></ul>
+					<ul><li>list content 7</li></ul>
+					<ul><li>list content 8</li></ul>
+					<ul><li>list content 9</li></ul>
+					<ul><li>list content 10</li></ul>
+				</div>
+
+				<!-- CONCEPT ART PAGE -->
+				<div id="concept-art" class="page" style="display:none;">
+					<h1>concept art</h1>
+					<img src="image1.jpg" alt="image 1">
+					<img src="image2.jpg" alt="image 2">
+					<img src="image3.jpg" alt="image 3">
+					<ul><li>list content 1</li></ul>
+					<ul><li>list content 2</li></ul>
+					<ul><li>list content 3</li></ul>
+					<ul><li>list content 4</li></ul>
+					<ul><li>list content 5</li></ul>
+					<ul><li>list content 6</li></ul>
+					<ul><li>list content 7</li></ul>
+					<ul><li>list content 8</li></ul>
+					<ul><li>list content 9</li></ul>
+					<ul><li>list content 10</li></ul>
+				</div>
+
+				<!-- ILLUSTRATIONS PAGE -->
+				<div id="illustrations" class="page" style="display:none;">
+					<h1>illustrations</h1>
+					<img src="image1.jpg" alt="image 1">
+					<img src="image2.jpg" alt="image 2">
+					<img src="image3.jpg" alt="image 3">
+					<ul><li>list content 1</li></ul>
+					<ul><li>list content 2</li></ul>
+					<ul><li>list content 3</li></ul>
+					<ul><li>list content 4</li></ul>
+					<ul><li>list content 5</li></ul>
+					<ul><li>list content 6</li></ul>
+					<ul><li>list content 7</li></ul>
+					<ul><li>list content 8</li></ul>
+					<ul><li>list content 9</li></ul>
+					<ul><li>list content 10</li></ul>
+				</div>
+
+				<!-- OIL PAINTINGS PAGE -->
+				<div id="oil-paintings" class="page" style="display:none;">
+					<h1>oil paintings</h1>
+					<img src="image1.jpg" alt="image 1">
+					<img src="image2.jpg" alt="image 2">
+					<img src="image3.jpg" alt="image 3">
+					<ul><li>list content 1</li></ul>
+					<ul><li>list content 2</li></ul>
+					<ul><li>list content 3</li></ul>
+					<ul><li>list content 4</li></ul>
+					<ul><li>list content 5</li></ul>
+					<ul><li>list content 6</li></ul>
+					<ul><li>list content 7</li></ul>
+					<ul><li>list content 8</li></ul>
+					<ul><li>list content 9</li></ul>
+					<ul><li>list content 10</li></ul>
+				</div>
+
+				<!-- ABOUT ME PAGE -->
+				<div id="about-me" class="page" style="display:none;">
+					<h1>about me</h1>
+
+					<p>
+						My name is Sera Eryorulmaz, I am a multidisciplinary artist from Turkey. My work revolves around bringing fantasy characters to real life. Costume making is my passion.
+					</p>
+
+					<p>
+						I studied illustration at SVA and graduated 2026. Currently I am studying Design and Technology at Parsons and will be graduating in 2028. Even though I studied illustration I took many different classes outside my major such as:
+					</p>
+
+					<p>
+						silk printing, jewelry making, ceramics, tv and cinema makeup.
+					</p>
+
+					<p>
+						I have a wide range of skills.
+					</p>
+
+					<p>
+						<strong>Fine arts:</strong><br>
+						watercolors, oil paint, markers, graphite, charcoal.
+					</p>
+
+					<p>
+						<strong>Digital art:</strong><br>
+						procreate, photoshop, adobe illustrator.
+					</p>
+
+					<p>
+						<strong>Costume making:</strong><br>
+						sewing, pattern making, wig making and styling, prop making, making shoe covers, jewelry making, leather work, silk printing fabric, corset making.
+					</p>
+
+					<p>
+						<strong>Makeup:</strong><br>
+						glam makeup, costume makeup, sfx makeup, prosthetic making.
+					</p>
+
+					<p>
+						<strong>Sculpture:</strong><br>
+						ceramics, woodworking, mold making, casting.
+					</p>
+
+					<img src="your-photo.jpg" alt="photo of me">
+					<img src="another-image.jpg" alt="description of image">
+				</div>
+
+			</td>
+		</tr>
+	</table>
+</body>
+</html>
