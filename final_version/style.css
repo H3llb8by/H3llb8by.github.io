@@ -1,0 +1,124 @@
+html, body {
+	height: 100%;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	background-image: url('main_bg.jpg');
+	background-size: cover;
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+}
+
+/* Make the table fill the whole screen */
+table {
+	height: 100%;
+	width: 100%;
+	border-collapse: collapse;
+}
+
+/* Sidebar - transparent so the page background shows through */
+.sidebar {
+	background: linear-gradient(to bottom, rgba(137, 207, 240, 0.75), rgba(75, 0, 130, 0.75));
+	padding: 40px 28px;
+	width: 240px;
+	height: 100%;
+	border-radius: 0 14px 14px 0;
+	box-sizing: border-box;
+}
+
+.sidebar ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.sidebar a {
+	color: #FF69B4;
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 35px;
+	display: block;
+	padding: 14px 0;
+	-webkit-text-stroke: 0.3px black;
+	text-shadow: 
+		-0.3px -0.3px 0 black,
+		 0.3px -0.3px 0 black,
+		-0.3px  0.3px 0 black,
+		 0.3px  0.3px 0 black;
+}
+
+.sidebar a:hover {
+	color: #ff85c1;
+}
+
+/* Page content areas */
+.page {
+	min-height: 100vh;
+	width: 100%;
+	box-sizing: border-box;
+	padding: 20px 30px;
+}
+
+/* About Me padding */
+#about-me {
+	padding: 50px;
+}
+
+/* About Me text */
+/* About Me text */
+#about-me h1 {
+	color: white;
+	font-weight: bold;
+	-webkit-text-stroke: 0;
+	text-shadow: none;
+	font-size: 42px;        /* heading size */
+}
+
+#about-me p {
+	color: white;
+	font-weight: bold;
+	-webkit-text-stroke: 0;
+	text-shadow: none;
+	font-size: 25px;        /* paragraph size  */
+	line-height: 1.5;
+
+}
+
+/* About Me image */
+#about-me img {
+	max-width: 600px;
+	height: auto;
+	display: block;
+	margin-top: 20px;
+	border-radius: 8px;
+	object-fit: cover;
+}
+
+/* Gallery headings */
+#illustrations h1,
+#watercolors h1,
+#oil-paintings h1,
+#costumes h1 {
+	margin-bottom: 24px;
+}
+
+/* Gallery */
+.gallery {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+	gap: 20px;
+	max-width: 100%;
+}
+
+.gallery img {
+	width: 100%;
+	height: auto;
+	max-height: 500px;
+	object-fit: contain;
+	border-radius: 8px;
+	display: block;
+	background: rgba(0, 0, 0, 0.05);
+}

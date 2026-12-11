@@ -1,0 +1,184 @@
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Hellbaby</title>
+	<link rel="stylesheet" href="style.css">
+	<script>
+	function showPage(pageId) {
+		// Hide all pages
+		var sections = document.getElementsByClassName("page");
+		for (var i = 0; i < sections.length; i++) {
+			sections[i].style.display = "none";
+		}
+
+		// Show the selected page
+		document.getElementById(pageId).style.display = "block";
+
+		// Full-page backgrounds (covers sidebar too)
+		var backgrounds = {
+			"home": "url('main_bg.jpg')",
+			"costumes": "url('Bg.jpg')",          
+			"watercolors": "url('Bg.jpg')",       
+			"illustrations": "url('Bg.jpg')",    
+			"oil-paintings": "url('Bg.jpg')",     
+			"about-me": "url('Aboutme_background.jpg')"
+		};
+
+		document.body.style.backgroundImage = backgrounds[pageId] || "url('main_bg.jpg')";
+		document.body.style.backgroundSize = "cover";
+		document.body.style.backgroundPosition = "center center";
+		document.body.style.backgroundRepeat = "no-repeat";
+		document.body.style.backgroundAttachment = "fixed";
+	}
+
+	window.onload = function() {
+		showPage("home");
+	}
+</script>
+</head>
+<body>
+	<table>
+		<tr>
+			<td width="280" valign="top" style="height: 100%;">
+				<div class="sidebar">
+					<ul>
+						<li><a href="#" onclick="showPage('home'); return false;">home</a></li>
+						<li><a href="#" onclick="showPage('costumes'); return false;">costumes</a></li>
+						<li><a href="#" onclick="showPage('watercolors'); return false;">watercolors</a></li>
+						<li><a href="#" onclick="showPage('illustrations'); return false;">illustrations</a></li>
+						<li><a href="#" onclick="showPage('oil-paintings'); return false;">oil paintings</a></li>
+						<li><a href="#" onclick="showPage('about-me'); return false;">about me</a></li>
+					</ul>
+				</div>
+			</td>
+			<td valign="top">
+				<!-- HOME PAGE -->
+				<div id="home" class="page">
+					
+				</div>
+
+				<!-- COSTUMES PAGE -->
+				<div id="costumes" class="page" style="display:none;">
+					<h1>costumes</h1>
+					<div class="gallery">
+						<img src="seras.jpg" alt="seras">
+						<img src="blair_3.jpg" alt="blair_3">
+						<img src="blair_1.jpg" alt="blair_1">
+						<img src="blair_2.jpg" alt="blair_2">
+						<img src="harley52.jpg" alt="harley52">
+						<img src="harley_original_1.jpg" alt="harley_original_1">
+						<img src="harleyfanexpo_1.jpg" alt="harleyfanexpo_1">
+						<img src="harleyfanexpo_2.jpg" alt="harleyfanexpo_2">
+						<img src="lich_sword.jpg" alt="lich_sword">
+						<img src="quiet1.jpg" alt="quiet1">
+						<img src="quiet2.jpg" alt="quiet2">
+						<img src="slan_1.jpg" alt="slan_1">
+						<img src="slan_2.jpg" alt="slan_2">
+						<img src="catwoman_1.jpg" alt="catwoman_1">
+						<img src="catwoman_2.jpg" alt="catwoman_2">
+						<img src="evelynn_1.jpg" alt="evelynn_1">
+						<img src="evelynn_2.jpg" alt="evelynn_2">
+						<img src="2B_1.jpg" alt="2B_1">
+						<img src="a2_2.jpg" alt="a2_2">
+						<img src="a2_3.jpg" alt="a2_3">
+						<img src="kaine_1.jpg" alt="kaine_1">
+						<img src="kaine_2.jpg" alt="kaine_2">
+						<img src="roberta.jpg" alt="roberta">
+					</div>
+					<ul><li>list content 10</li></ul>
+				</div>
+
+				<!-- WATERCOLORS PAGE -->
+				<div id="watercolors" class="page" style="display:none;">
+					<h1>watercolors</h1>
+					<div class="gallery">
+						<img src="jkr-watercolor.jpeg" alt="jkr-watercolor">
+						<img src="octopusandblue.jpg" alt="octopusandblue">
+						<img src="rubinwatercolor.jpg" alt="rubinwatercolor">
+						<img src="watercoloreyes.jpg" alt="watercoloreyes">
+						<img src="watercolornecklace.jpg" alt="watercolornecklace">
+						<img src="shapeofwatercolor.jpg" alt="shapeofwatercolor">
+					</div>
+					<ul><li> </li></ul>
+				</div>
+
+				<!-- ILLUSTRATIONS PAGE -->
+				<div id="illustrations" class="page" style="display:none;">
+					<h1>illustrations</h1>
+					<div class="gallery">
+						<img src="berserkegg.jpg" alt="berserkegg">
+						<img src="berserkwolf.jpg" alt="berserkwolf">
+						<img src="fight.jpg" alt="fight">
+						<img src="knightinred.jpg" alt="knightinred">
+						<img src="lilithillust.jpg" alt="lilithillust">
+						<img src="shapeofwaterdigital.jpg" alt="shapeofwaterdigital">
+						<img src="sistersdigital.jpg" alt="sistersdigital">
+						<img src="theson.jpg" alt="theson">
+						<img src="kornposter.jpg" alt="kornposter">
+						<img src="bludevil.jpg" alt="bludevil">
+						<img src="ladyinguache.jpg" alt="ladyinguache">
+						<img src="snakemarkers.jpg" alt="snakemarkers">
+						<img src="nightride.jpg" alt="nightride">
+					</div>
+					<ul><li> </li></ul>
+				</div>
+
+				<!-- OIL PAINTINGS PAGE -->
+				<div id="oil-paintings" class="page" style="display:none;">
+					<h1>oil paintings</h1>
+					<div class="gallery">
+						<img src="clownoil.jpg" alt="clownoil">
+						<img src="glasgowoil.jpg" alt="glasgowoil">
+						<img src="lichinoil.jpg" alt="lichinoil">
+						<img src="lilithinoil.jpg" alt="lilithinoil">
+						<img src="dreamsinoill.jpg" alt="dreamsinoill">
+						<img src="skullsoil.jpeg" alt="skullsoil">
+						<img src="oilwings.jpg" alt="oilwings">
+						<img src="maryoil.jpg" alt="maryoil">
+						<img src="red0oil.jpg" alt="red0oil">
+					</div>
+					<ul><li> </li></ul>
+				</div>
+
+				<!-- ABOUT ME PAGE -->
+				<div id="about-me" class="page" style="display:none;">
+					<h1>about me</h1>
+					<p>
+						My name is Sera Eryorulmaz, I am a multidisciplinary artist from Turkey. My work revolves around bringing fantasy characters to real life. Costume making is my passion.
+					</p>
+					<p>
+						I studied illustration at SVA and graduated 2026. Currently I am studying Design and Technology at Parsons and will be graduating in 2028. Even though I studied illustration I took many different classes outside my major such as:
+					</p>
+					<p>
+						silk printing, jewelry making, ceramics, tv and cinema makeup.
+					</p>
+					<p>
+						I have a wide range of skills.
+					</p>
+					<p>
+						<strong>Fine arts:</strong><br>
+						watercolors, oil paint, markers, graphite, charcoal.
+					</p>
+					<p>
+						<strong>Digital art:</strong><br>
+						procreate, photoshop, adobe illustrator.
+					</p>
+					<p>
+						<strong>Costume making:</strong><br>
+						sewing, pattern making, wig making and styling, prop making, making shoe covers, jewelry making, leather work, silk printing fabric, corset making.
+					</p>
+					<p>
+						<strong>Makeup:</strong><br>
+						glam makeup, costume makeup, sfx makeup, prosthetic making.
+					</p>
+					<p>
+						<strong>Sculpture:</strong><br>
+						ceramics, woodworking, mold making, casting.
+					</p>
+					<img src="hellbaby.jpg" alt="photo of me">
+				</div>
+			</td>
+		</tr>
+	</table>
+</body>
+</html>
